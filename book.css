@@ -1,0 +1,58 @@
+.booking button {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+    padding:10px 20px 10px 20px;
+    width: 100%;
+    
+    
+}
+
+.booking button:hover {
+    background-color: #2980b9;
+}
+
+
+.booking {
+    
+    border-style: outset;
+    padding: 20px;
+    border-radius: 8px;
+    width: 320px;
+    margin:auto;
+    
+}
+
+.booking label {
+    display:flex;
+    font-weight: bold;
+}
+.booking input{
+    padding: 8px;
+    padding-right:130px;
+    border-radius: 4px;
+    border: 1px;
+    border-style: solid;
+    border-color:#ccc;
+}
+.all{
+    padding-bottom: 280px;
+    border-radius:18px;
+   background-image: url(bg2.jpg);
+   background-size: cover;
+   padding-top: 20px;
+}
+.ba button{
+    background-color: aliceblue;
+    color: black;
+   
+    
+    
+}
+.ba button:hover{
+    background-color:silver;
+    
+}

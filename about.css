@@ -1,0 +1,61 @@
+*{
+         font-family:Verdana, Geneva, Tahoma, sans-serif ;
+         
+}
+.head{
+    color:black;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding-left:30px;
+}
+ul{
+    display:flex;
+    justify-content:baseline;
+    align-items:center;
+    gap:200px;
+    padding-left:500px;
+}
+ul li{
+    list-style:none;
+}
+ul li a{
+    text-decoration: none;
+    color:black;
+     font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+ul li a:hover{
+    color:blanchedalmond;
+}
+.container {
+    margin: auto;
+    width: 900px;
+    color:black;
+    padding: 40px;
+    border-radius: 10px;
+   
+}
+
+.container h2 {
+    text-align: center;
+    color:black;
+    
+}
+
+.of{
+   text-align: center;
+    font-size:16px;
+}
+.all{
+   
+    padding-bottom: 200px;
+    border-radius:10px;
+    gap:0;
+}
+.video{
+     position:absolute;
+     top:0;
+     left:0;
+     z-index:-1;
+     height: 100%;
+     width: 100%;
+     object-fit:cover;  
+}

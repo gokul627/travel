@@ -1,0 +1,84 @@
+
+*{
+         font-family:Verdana, Geneva, Tahoma, sans-serif ;
+}
+.head{
+    color:black;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding-right: 30px;
+}
+ul{
+    
+    display:flex;
+    gap:200px;
+    padding-left:500px;
+}
+ul li{
+    list-style: none;
+    
+}
+ul li a{
+    text-decoration: none;
+    color:black;
+     font-family:Verdana, Geneva, Tahoma, sans-serif ;
+
+     
+}
+.but{
+    padding-left:210px;
+}
+ul li a:hover{
+    color:blanchedalmond;
+}
+.video{
+     position:absolute;
+     top:0;
+     left:0;
+     z-index:-1;
+     height: 100%;
+     width: 100%;
+     object-fit:cover;  
+}
+p{
+    color:black;
+    font-size:35px;
+    text-align: center;
+    padding-top:100px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+h3{
+    padding-left:1050px;
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    
+}
+h2{
+    padding-top:15px;
+}
+.btn{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: chocolate;
+    font-size:15px;
+    color:black;
+    border-color:chocolate;
+    border-radius: 10px;
+    
+}
+.btn:hover{
+    background-color: beige;
+}
+button {
+    
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  background-color:blue;
+  
+}
+button:hover {
+  background-color:cornflowerblue;
+
+}
+

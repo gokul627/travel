@@ -1,0 +1,84 @@
+*{
+         font-family:Verdana, Geneva, Tahoma, sans-serif ;
+         
+}
+.head{
+    color:black;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding-left: 30px;
+}
+ul{
+    
+    display:flex;
+    justify-content:baseline;
+    align-items:center;
+    gap:200px;
+    padding-left:500px;
+}
+ul li{
+    list-style: none;
+}
+ul li a{
+    text-decoration: none;
+    color:black;
+     font-family:Verdana, Geneva, Tahoma, sans-serif ;
+}
+ul li a:hover{
+    color:blanchedalmond;
+}
+
+.form {
+  width:450px;
+  padding: 20px;
+  margin: auto;
+  border-radius:15px;
+   border:5px;
+  border-style:ridge;
+ 
+}
+
+input{
+  padding: 10px;
+  border: 1px;
+  border-style: solid;
+  border-radius: 5px;
+  background-color: white;
+}
+
+    
+
+button {
+    
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  background-color:blue;
+}
+
+button:hover {
+  background-color:cornflowerblue;
+}
+
+.contact{
+ padding-bottom:150px;
+  text-align: center;
+  padding-top:40px;
+
+  
+}
+.container{
+  text-align: center;
+}
+.video{
+     position:fixed;
+     top:0;
+     left:0;
+     z-index:-1;
+     height: 100%;
+     width: 100%;
+     object-fit:cover;  
+     
+}
